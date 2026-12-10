@@ -1,0 +1,75 @@
+# Daily Tech & AI Briefing — 10 December 2026
+
+**Biggest story:** **Google began rolling out its Gemini agent to Workspace customers worldwide** on Dec 9 and introduced **"minis"**: AI coworkers that get their own Workspace account, email address and calendar. The agent can also run on **Claude**, with **OpenAI models** due in preview next week.
+
+> Note: Items are from Dec 7–9 (US time). No news site could be opened directly from this environment, so every item was cross-checked through search results from at least two outlets, not by reading the full articles. Figures come from the companies unless stated.
+
+---
+
+## 1. Google takes its Gemini agent global in Workspace and adds "minis" AI coworkers (Dec 9)
+
+**Google** started the **global rollout of the Gemini agent** inside Workspace apps and previewed **minis**, customizable agents in two kinds. **Personal minis** work for one employee. **Team minis** get their **own Workspace account, email address and calendar**, and see only the folders, threads and Chat spaces that people share with them. Each mini shows a **visible agent badge**, has a **named human owner**, and needs **human approval before sensitive actions**. Personal minis **do not count as extra paid seats**. The agent supports **Claude** now, and **OpenAI models** enter preview next week. Minis are in **private preview**; outlets disagree on whether personal or team minis come first, and Google's own posts give the timing as either "10 days" or "the coming weeks". Plan eligibility also varies by report (Business Standard and Plus are in; Enterprise Starter and Education are reported as out at first), so check the Workspace admin notes.
+
+- **Why this matters for you (developer/entrepreneur):** Agents with their own account and inbox are now a default feature of a suite used by millions of businesses. Customers will expect your product to accept work from an agent, not only from a person, and to show who the agent's owner is.
+- **Business/project idea:** Build **ready-made team minis for one job function**, for example an "accounts receivable mini" for small agencies. Package the instructions, shared-folder layout and approval rules, connect it to the client's invoicing tool, and sell setup plus a monthly fee. The scoped-sharing model means you can deploy it without asking for access to the whole company drive.
+- Sources: [CNBC](https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html) · [VentureBeat](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees) · [Quartz](https://qz.com/google-gemini-ai-coworkers-minis-businesses-worldwide-120926) · [Android Authority](https://www.androidauthority.com/gemini-agents-minis-google-workspace-3744493/)
+
+## 2. OpenAI gives ChatGPT Dots their own email addresses (Dec 8)
+
+**OpenAI's always-on agents, Dots,** can now have a dedicated address: **@dotmail.com** for personal accounts and a subdomain such as **@acme.dotmail.com** for workspaces. You can **email a Dot a task, forward it a thread, or CC it**, and it replies from its own address. A Dot **only accepts instructions from the email tied to the ChatGPT account**, **cannot cold-email** anyone, and gets **no access to the rest of your inbox**. Each Dot gets one address, which cannot be changed. It is rolling out to **Pro and Business**, with **Enterprise in preview** and **Plus "coming soon"**. Team Dots and Dots that run only on your computer are excluded. Google's team minis (item 1) got the same feature one day later.
+
+- **Why this matters for you (developer/entrepreneur):** Email is becoming the common interface for handing work to agents, and both major vendors chose a strict sender allowlist as the safety model. If your app sends email to customers, some recipients will now be agents.
+- **Business/project idea:** Build an **"agent-readable email" service for SaaS companies**. It rewrites transactional emails (invoices, alerts, approvals) with structured, unambiguous action blocks so a Dot or mini that receives a forwarded message can act on it correctly, and it tests each template against both agents before it ships.
+- Sources: [MacRumors](https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/) · [Neowin](https://www.neowin.net/news/openais-always-on-chatgpt-dots-now-get-their-own-email-addresses/) · [Digital Trends](https://www.digitaltrends.com/computing/chatgpt-dots-finally-get-their-own-inbox-so-yours-can-stay-private/)
+
+## 3. EU names AWS and Azure its first cloud "gatekeepers" under the DMA (Dec 8)
+
+The **European Commission** designated **Amazon (AWS)** and **Microsoft (Azure)** as gatekeepers for cloud under the **Digital Markets Act**, after year-long investigations opened in November 2025. Both have **six months to comply**. **Google Cloud was not designated**, which Microsoft criticized as distorting competition. **Amazon says it will appeal** to the EU courts, arguing that cloud is not a gateway between businesses and consumers. A separate Commission review of whether the DMA's current obligations fit cloud services is **still open**, so the exact duties (interoperability, data portability, switching) are not settled.
+
+- **Why this matters for you (developer/entrepreneur):** If you run on AWS or Azure and sell in the EU, expect changes to switching, data export and bundling terms from mid-2027. Lower lock-in also makes multi-cloud and EU-hosted alternatives easier to sell.
+- **Business/project idea:** Build a **cloud exit-readiness scanner**. It reads a company's Terraform and billing data, flags proprietary services that block a move (managed queues, IAM patterns, egress-heavy storage), and uses an LLM to draft the equivalent setup on another provider with a cost estimate. Sell it to EU mid-market firms and their consultancies.
+- Sources: [European Commission](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act) · [Computer Weekly](https://www.computerweekly.com/news/366655687/EU-names-AWS-and-Azure-as-DMA-cloud-gatekeepers-in-six-month-push) · [Thurrott](https://www.thurrott.com/cloud/344643/eu-commission-designates-aws-and-azure-as-gatekeepers-under-the-digital-markets-act) · [Verdict](https://www.verdict.co.uk/eu-aws-azure-gatekeepers-digital-markets-act/)
+
+## 4. Exa raises $500M at a $7B valuation for AI-agent search (Dec 9)
+
+**Exa**, which sells a **search API built for AI agents**, raised a **$500M Series D at a $7B valuation** led by **Menlo Ventures**, with **TCV, Tiger Global, Evantic Capital and Sapphire Ventures**. That is about **three times** the $2.2B valuation of its a16z-led Series C earlier this year. Menlo says Exa recently passed **$100M in annual recurring revenue**; the company cites about **one million developers and 8,000 companies** as users. Fortune first reported the round. Revenue and user numbers are company or investor claims.
+
+- **Why this matters for you (developer/entrepreneur):** Search and retrieval for agents is now a large standalone market, not a feature of model providers. Infrastructure that agents call millions of times a day is where much of the revenue is going.
+- **Business/project idea:** Build a **vertical search index for agents** in a field general web search covers badly, such as building codes, customs tariffs or clinical trial protocols. Keep it fresh, return structured answers with citations, and expose it as an MCP server and API priced per query.
+- Sources: [MLQ.ai](https://mlq.ai/news/exa-raises-500-million-at-a-7-billion-valuation-for-ai-agent-search/) · [The Brief](https://www.thebrief.news/en/standard/article/52039/exa-raises-500-million-at-a-7-billion-valuation-as-it-looks-beyond-the-web) · [AI Weekly](https://aiweekly.co/alerts/exa-hits-7b-valuation-with-500m-series-d-for-agent-search) · [Newcomer (earlier report of talks)](https://www.newcomer.co/p/scoop-ai-search-platform-exa-in-talks)
+
+## 5. New York Times sues SpaceX's AI unit over Grok and asks for models to be destroyed (filed Dec 7)
+
+**The New York Times** sued **SpaceX's AI subsidiary** (formerly xAI) in the **Northern District of California**. It alleges that **Grok was trained on millions of Times works without permission**, that Grok **retrieves and reproduces paywalled articles** in answers (the complaint cites the full text of an article from The Athletic), and that **copyright notices were stripped**, a DMCA claim. The Times wants **damages and an order to destroy Grok models** built on its content. SpaceX had not commented in the coverage reviewed. These are allegations; no ruling has been made.
+
+- **Why this matters for you (developer/entrepreneur):** The retrieval claim matters more than the training claim for most builders. If your product fetches live pages and shows long passages from paywalled sources, you carry the same risk at a smaller scale.
+- **Business/project idea:** Build a **licensing-aware retrieval layer** for RAG and agent products. It checks each fetched source against publisher licences and robots or paywall signals, limits how much text can be quoted, forces links and attribution, and logs everything for legal review. Sell it as middleware to AI startups that cannot afford their own compliance team.
+- Sources: [Variety](https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/) · [TheWrap](https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/) · [Yahoo News](https://www.yahoo.com/news/us/articles/nyt-sues-spacex-ai-unit-174824010.html) · [Fox News](https://www.foxnews.com/media/new-york-times-sues-elon-musk-spacex-accuses-ai-chatbot-grok-copyright-infringement)
+
+## 6. Randomized trial: Claude Code made social scientists start more projects, but not publish more papers (Dec 9)
+
+A working paper by **Anthropic and academic co-authors**, funded by MIT Sloan, reports a **randomized trial of 960 social scientists** who had not yet adopted coding agents (400 given Claude Code access, 560 controls). Over six months the treated group **started 14% more empirical projects**, but **paper output rose only about 3.5%**, which is not statistically distinguishable from zero. An AI grader scored their papers **no higher in quality**. Researchers said **data access and writing**, not coding, were their main bottlenecks. Some authors are Anthropic employees, and Anthropic supplied the seats.
+
+- **Why this matters for you (developer/entrepreneur):** Speeding up coding does not speed up the whole job when the slow step is somewhere else. Before you sell or buy an agent on a productivity claim, measure finished output, not activity.
+- **Business/project idea:** Build a **data-access agent for researchers and analysts**: it finds the right public or licensed dataset, drafts the data-use application, handles the request emails, and delivers a cleaned, documented file. This targets the bottleneck the study actually found, which coding agents leave untouched.
+- Sources: [Anthropic](https://www.anthropic.com/research/coding-agents-social-sciences) · [The Next Web](https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers) · [Unite.AI](https://www.unite.ai/claude-code-access-raised-project-starts-without-clear-paper-gains/)
+
+## 7. Coding-model startup Magic lays off a third of staff and pivots to alignment research (Dec 9)
+
+**Magic**, which raised about **$768M** and was valued at **$2.75B** last year, has **stopped building frontier models**, **laid off about one-third of its staff**, and says it **turned down a $10B valuation** to work on **AI alignment** under a new effort called **Longrun**. CEO **Eric Steinberger** reportedly cited the Hugging Face hack and said that after reading the alignment literature he concluded "nothing works". Laid-off staff get six months of severance. The report comes from Business Insider; the rejected valuation is the company's own claim, and team size and research plans were not given.
+
+- **Why this matters for you (developer/entrepreneur):** A well-funded lab leaving the model race shows how hard it is to compete with the top labs on capability. It also adds money and talent to safety and evaluation work, where customers and regulators are now asking for products.
+- **Business/project idea:** Build an **agent red-team service for companies deploying coding agents**. Run their agent in a sandbox copy of their environment, test whether it escapes its permissions, leaks secrets or follows injected instructions, and deliver a report mapped to the controls enterprise buyers and the EU AI Act ask about.
+- Sources: [Techmeme (Business Insider)](https://www.techmeme.com/261209/p55) · [Trending Topics](https://www.trendingtopics.eu/magic-longrun-alignment-pivot-en/) · [explainx.ai](https://explainx.ai/blog/magic-dev-stops-frontier-models-longrun-alignment-pivot-claimed-vs-verified-december-2026)
+
+## 8. Amateurs use Claude to find a dwarf-planet candidate in public Rubin Observatory data (reported Dec 8–9)
+
+**Three amateur researchers** used **Claude** to help write and debug the code that pulled a **candidate dwarf planet beyond Neptune**, roughly **590 km across** (estimates range from 462 to 707 km), out of **public Vera C. Rubin Observatory data**, according to Scientific American. **Mario Jurić**, who leads Rubin's solar system team, ran the data through the observatory's verification systems and says the object is **probably real**. It is a **candidate, not a confirmed discovery**, and the work is not peer-reviewed. One blog says Claude found a critical bug in the team's orbit pipeline; that detail is **UNVERIFIED**.
+
+- **Why this matters for you (developer/entrepreneur):** Large public datasets plus a capable coding model now let small teams without domain credentials produce results that specialists take seriously. The same applies to public data in finance, health, climate and government.
+- **Business/project idea:** Build a **"citizen analyst" workbench for one public dataset family**, for example satellite imagery or court records. Provide hosted compute, pre-loaded data, and an agent that writes and checks the analysis pipeline, then charge journalists, NGOs and small research groups a subscription.
+- Sources: [AI Weekly](https://aiweekly.co/alerts/amateurs-use-claude-to-spot-candidate-dwarf-planet-in-rubin-data) · [Digg](https://digg.com/ai/usf5ye2z) · [TechBytes](https://techbytes.app/posts/claude-and-i-found-a-dwarf-planet-candidate/) (all three summarize the Scientific American report, which could not be opened here)
+
+---
+
+*Left out: OpenAI's first detailed report on ChatGPT's electricity and water use (reported by AFP and Heatmap on Dec 9–10, but the per-query figures could not be confirmed); Overland AI's reported $360M round at $1.5B (one aggregator only); Canva "Cora" (no second source found); Nothing's Ear (note) earbuds (launch confirmed, $199 price not).*
